@@ -1,2 +1,2 @@
 Welcome to the sequencing-utilities wiki!  
-[new page](Utilities on Illumina sequencing)
+[Next Page](Utilities on Illumina sequencing)
