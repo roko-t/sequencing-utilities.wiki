@@ -1,4 +1,4 @@
-# This repository is for Utilities on Illumina sequencing.
+# Utilities on Illumina sequencing
 ## check_sheet.pl
 SampleSheetが定められた書式で書かれているかを確認します。
 
