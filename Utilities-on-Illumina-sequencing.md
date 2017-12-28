@@ -1,10 +1,7 @@
-# Utilities on Illumina sequencing
-
-***
-## check_sheet.pl
+# check_sheet.pl
 SampleSheetが定められた書式で書かれているかを確認します。
 
-### 確認していること
+## 確認していること
 1. カラム数：10
 1. ヘッダ行のカラム名
 1. Lane番号：1-8　
